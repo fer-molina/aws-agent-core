@@ -24,6 +24,48 @@
           ]
         }
       }
+    },
+    {
+      "name": "VulnerabilityRemediation",
+      "build": "CodeZip",
+      "entrypoint": "main.py",
+      "codeLocation": "app/VulnerabilityRemediation",
+      "runtimeVersion": "PYTHON_3_14",
+      "protocol": "HTTP",
+      "envVars": [
+        {
+          "name": "PRISMA_MODE",
+          "value": "api"
+        },
+        {
+          "name": "PRISMA_API_URL",
+          "value": "https://api.prismacloud.io"
+        },
+        {
+          "name": "PRISMA_APPLICATION_SOURCE",
+          "value": "applications"
+        },
+        {
+          "name": "GITLAB_URL",
+          "value": "https://gitlab.com"
+        },
+        {
+          "name": "GITLAB_GROUP",
+          "value": "lifemiles-it"
+        },
+        {
+          "name": "REMEDIATION_SEVERITIES",
+          "value": "CRITICAL,HIGH,MEDIUM,LOW"
+        },
+        {
+          "name": "REMEDIATION_DRY_RUN",
+          "value": "false"
+        }
+      ],
+      "lifecycleConfiguration": {
+        "idleRuntimeSessionTimeout": 900,
+        "maxLifetime": 28800
+      }
     }
   ],
   "memories": [
