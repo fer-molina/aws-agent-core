@@ -34,6 +34,10 @@
       "protocol": "HTTP",
       "envVars": [
         {
+          "name": "VULNERABILITY_SOURCES",
+          "value": "prisma,veracode"
+        },
+        {
           "name": "PRISMA_MODE",
           "value": "api"
         },
@@ -44,6 +48,22 @@
         {
           "name": "PRISMA_APPLICATION_SOURCE",
           "value": "applications"
+        },
+        {
+          "name": "VERACODE_MODE",
+          "value": "api"
+        },
+        {
+          "name": "VERACODE_API_URL",
+          "value": "https://api.veracode.com"
+        },
+        {
+          "name": "VERACODE_SCAN_TYPES",
+          "value": "STATIC,SCA"
+        },
+        {
+          "name": "VERACODE_REPO_CUSTOM_FIELD",
+          "value": "GitLab Repository"
         },
         {
           "name": "GITLAB_URL",
