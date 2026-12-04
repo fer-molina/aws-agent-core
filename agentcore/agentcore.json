@@ -34,8 +34,12 @@
       "protocol": "HTTP",
       "envVars": [
         {
-          "name": "VULNERABILITY_SOURCES",
-          "value": "prisma,veracode"
+          "name": "PRISMA_ENABLED",
+          "value": "true"
+        },
+        {
+          "name": "VERACODE_ENABLED",
+          "value": "true"
         },
         {
           "name": "PRISMA_MODE",
